@@ -5,4 +5,4 @@ Open issues:
 - Connection to Lucene 
 - Which data to scrape (html, Position on source page)
 
-![Datenmodell](https://user-images.githubusercontent.com/44675313/58623744-f661f700-82ce-11e9-9645-f47b80babec3.jpg)
+![Datenmodell](https://user-images.githubusercontent.com/44675313/58624357-50af8780-82d0-11e9-93b7-5b35070f34e9.jpg)
