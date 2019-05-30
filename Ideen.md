@@ -1,0 +1,1 @@
+Zwischenspeicher bis Jira oder anderes Tool verwendet wird zur Sammlung von User Stories:
