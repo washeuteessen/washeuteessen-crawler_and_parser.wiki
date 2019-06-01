@@ -1,3 +1,2 @@
 How To:
-
-![Scraping](https://user-images.githubusercontent.com/44675313/58716140-a8c9b500-83c8-11e9-901c-378d859ecc26.jpg)
+![Scraping](https://user-images.githubusercontent.com/44675313/58749517-8b0f5500-8487-11e9-993f-a0099a9065b2.jpg)
